@@ -18,7 +18,7 @@ A Django-based web application for managing products, categories, suppliers, and
 
 **Tech Stack:** Python, Django, HTML, CSS, Bootstrap, SQLite/PostgreSQL
 
-[View Project](https://github.com/dhanshreek2006-eng/my-dashboard-project) · [Live Demo](https://smartinventory-yful.onrender.com)
+[View Project](https://github.com/dhanshreek2006-eng/my-dashboard-project)
 
 ### 2. GuideConnect — Mentor & Student Networking Platform
 
