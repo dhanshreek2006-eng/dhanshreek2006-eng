@@ -35,8 +35,7 @@ A Django-based web application designed to connect students with mentors and hel
 - Building practical Python applications
 - Improving problem-solving skills
 
-## 📫 Connect With Me
-- GitHub: dhanshreek2006-eng
+## 📫 Connect With ME
 
 - **GitHub:** [dhanshreek2006-eng](https://github.com/dhanshreek2006-eng)
 
