@@ -7,8 +7,8 @@ I'm a computer science student who enjoys building practical applications and le
 ## 💻 Technical Skills
 
 - **Languages:** Python, C, C++, Java, C#
-- **Web Development:** Django, HTML, CSS, Bootstrap
-- **Data & Databases:** NumPy, Pandas, SQL, MySQL
+- **Web Development:** Django, HTML, CSS, Bootstrap , FastAPI(basics CRUD)
+- **Data & Databases:** NumPy, Pandas, Scikit-learn , SQL, MySQL
 - **Tools:** Git, GitHub
 
 ## 🚀 Featured Projects
